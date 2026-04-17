@@ -1,0 +1,7 @@
+.venv/
+backend/.deps/
+backend/__pycache__/
+backend/**/*.pyc
+frontend/.angular/
+frontend/dist/
+frontend/node_modules/
